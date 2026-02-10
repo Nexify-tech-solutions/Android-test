@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Assignment01</string>
+    <string name="name_hint">Enter Name</string>
+    <string name="dob_hint">Enter Date of Birth</string>
+    <string name="email_hint">Enter Email ID</string>
+    <string name="submit_button">Submit</string>
+    <string name="user_details">User Details</string>
+</resources>

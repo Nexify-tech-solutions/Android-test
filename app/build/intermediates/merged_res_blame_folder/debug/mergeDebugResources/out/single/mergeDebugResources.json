@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-debug-31:\\drawable_birth_input_bg.xml.flat",
+        "source": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-main-33:\\drawable\\birth_input_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-debug-31:\\layout_activity_second.xml.flat",
+        "source": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-main-33:\\layout\\activity_second.xml"
+    },
+    {
+        "merged": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-debug-31:\\drawable_table_border.xml.flat",
+        "source": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-main-33:\\drawable\\table_border.xml"
+    },
+    {
+        "merged": "com.example.assignment01.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.assignment01.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\gupta\\.gradle\\daemon\\8.13\\com.example.assignment01.app-main-33:\\layout\\activity_main.xml"
+    }
+]
